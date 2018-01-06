@@ -1,0 +1,25 @@
+Build the project, then run database migrations with `dotnet ef database update` before starting the site.
+
+## Database
+
+By default uses MSSQL LocalDB, only supported on Windows. For other platforms, install PostgreSQL, create a new database in it using one of many online guides, set your connection string in `appsettings.json` to something like `Username=Chris;Password=;Server=localhost;Port=5432;Database=ribosoft;Integrated Security=true;Pooling=true;` (change username, password, database to your settings) and change `EntityFrameworkProvider` to `Npgsql`.
+
+## Admin user
+
+There's no UI to mark a user as admin.
+
+- create a regular account via the web UI
+- if using MSSQL LocalDB:
+  - open Server Explorer in vs
+  - right click data connections and add a new connection
+  - select “microsoft sql server”, uncheck “always use this selection”
+  - server name is `(localdb)\mssqllocaldb`
+  - select `aspnet-ribosoft-...` in the database name dropdown below
+  - click ok
+  - expand the connection > Tables
+  - right click AspNetUsers > show table data, same for AspNetRoles and AspNetUserRoles 
+- if using PostgreSQL:
+  - open any PostgreSQL client or use the command line...
+- now add a new row in the `AspNetUserRoles` table containing the mapping for your `UserId` and `RoleId`: copy paste the uuids from your user’s Id in `AspNetUsers` and the admin role Id in `AspNetRoles`
+- log out and log back in
+  
