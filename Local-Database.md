@@ -1,8 +1,20 @@
 Build the project, then run database migrations with `dotnet ef database update` before starting the site.
 
-## Database
+## Database configuration
 
 By default uses MSSQL LocalDB, only supported on Windows. For other platforms, install PostgreSQL, create a new database in it using one of many online guides, set your connection string in `appsettings.json` to something like `Username=Chris;Password=;Server=localhost;Port=5432;Database=ribosoft;Integrated Security=true;Pooling=true;` (change username, password, database to your settings) and change `EntityFrameworkProvider` to `Npgsql`.
+
+## Migrations
+
+Migrations are like git commits for database schemas. You should run migrations when pulling in newer code, in case the schema has changed.
+
+### SQL Server (Windows):
+
+`dotnet ef database update -c ApplicationDbContext`
+
+### PostgreSQL:
+
+`dotnet ef database update -c NpgsqlDbContext`
 
 ## Admin user
 
