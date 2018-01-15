@@ -1,5 +1,3 @@
-Build the project, then run database migrations with `dotnet ef database update` before starting the site.
-
 ## Database configuration
 
 Set a connection string in appsettings.json. Change `EntityFrameworkProvider` to `SqlServer` or `Npgsql` depending on the type of database you're using. Npgsql is for PostgreSQL, SqlServer is for Microsoft SQL Server (including LocalDB which is automatically created for you in VS).
