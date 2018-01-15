@@ -2,7 +2,9 @@ Build the project, then run database migrations with `dotnet ef database update`
 
 ## Database configuration
 
-By default uses MSSQL LocalDB, only supported on Windows. For other platforms, install PostgreSQL, create a new database in it using one of many online guides, set your connection string in `appsettings.json` to something like `Username=Chris;Password=;Server=localhost;Port=5432;Database=ribosoft;Integrated Security=true;Pooling=true;` (change username, password, database to your settings) and change `EntityFrameworkProvider` to `Npgsql`.
+Set a connection string in appsettings.json. Change `EntityFrameworkProvider` to `SqlServer` or `Npgsql` depending on the type of database you're using. Npgsql is for PostgreSQL, SqlServer is for Microsoft SQL Server (including LocalDB which is automatically created for you in VS).
+
+By default it uses MSSQL LocalDB, only supported on Windows. For other platforms, install PostgreSQL, create a new database in it using one of many online guides, set your connection string in `appsettings.json` to something like `Username=ribosoft;Password=;Server=localhost;Port=5432;Database=ribosoft;Integrated Security=true;Pooling=true;` (change username, password, database to your settings) and change `EntityFrameworkProvider` to `Npgsql`.
 
 ## Migrations
 
