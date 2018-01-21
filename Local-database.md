@@ -32,6 +32,7 @@ There's no UI to mark a user as admin.
   - right click AspNetUsers > show table data, same for AspNetRoles and AspNetUserRoles 
 - if using PostgreSQL:
   - open any PostgreSQL client or use the command line...
+  - quick cheaty query: `insert into "AspNetUserRoles" values ((select "AspNetUsers"."Id" from "AspNetUsers" limit 1), (select "AspNetRoles"."Id" from "AspNetRoles" limit 1));`
 - now add a new row in the `AspNetUserRoles` table containing the mapping for your `UserId` and `RoleId`: copy paste the uuids from your user’s Id in `AspNetUsers` and the admin role Id in `AspNetRoles`
 - log out and log back in
   
