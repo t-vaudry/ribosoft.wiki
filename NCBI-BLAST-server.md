@@ -31,6 +31,8 @@ The title format contains the following information in `[key=value]` tags:
 
 Example: `[assembly_accession=GCF_000001635.26][asm_name=GRCm38.p6][taxid=10090][species_taxid=10090][organism_name=Mus musculus][type=genomic]`
 
+RefSeq genomic assemblies for various organisms can be found on the NCBI FTP server at ftp://ftp.ncbi.nlm.nih.gov/genomes/refseq/. A master list of assemblies to aid database creation can be found [here](ftp://ftp.ncbi.nlm.nih.gov/genomes/ASSEMBLY_REPORTS/assembly_summary_refseq.txt).
+
 ## Listing available databases
 
 Database installation may be validated with `blastdbcmd -list <database path> -recursive -list_outfmt '%f %t'`
