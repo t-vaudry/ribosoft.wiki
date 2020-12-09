@@ -5,7 +5,7 @@
 Prerequisites:
 
 - mono (http://www.mono-project.com/download/)
-- .NET Core 2.0 (https://www.microsoft.com/net/learn/get-started)
+- .NET Core 3.1 (https://www.microsoft.com/net/learn/get-started)
 - cmake >=3.5 (https://cmake.org/download/)
 - Visual Studio 2017 with .NET Core development enabled 
 
