@@ -6,12 +6,12 @@ This PR adds a dependency management script, `ribosoft.py`. It will download ext
 
 ## Setup
 
-It is suggested to set up a python virtualenv and run the script from within it:
+It is suggested to set up a pipenv and run the script from within it:
 
 ```sh
-$ python3 -m venv venv # creates a virtualenv called `venv`
-$ source venv/bin/activate # activates the virtualenv
-$ pip install -r requirements.txt # install the script requirements
+$ pip install pipenv
+$ pipenv install
+$ pipenv run python $GITHUB_WORKSPACE/ribosoft.py deps install --yes
 ```
 
 ## Project structure
