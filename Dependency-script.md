@@ -11,7 +11,7 @@ It is suggested to set up a pipenv and run the script from within it:
 ```sh
 $ pip install pipenv
 $ pipenv install
-$ pipenv run python $GITHUB_WORKSPACE/ribosoft.py deps install --yes
+$ pipenv run python ribosoft.py deps install --yes
 ```
 
 ## Project structure
