@@ -7,13 +7,13 @@ Prerequisites:
 - mono (http://www.mono-project.com/download/)
 - .NET Core 3.1 (https://www.microsoft.com/net/learn/get-started)
 - cmake >=3.5 (https://cmake.org/download/)
-- Visual Studio 2017 with .NET Core development enabled 
+- Visual Studio 2019 with .NET Core development enabled 
 
 RibosoftAlgo uses CMake and can be built with any CMake-supported generator:
 
 ```sh
 $ cd RibosoftAlgo/build
-$ cmake .. -G "Visual Studio 15 2017 Win64" # set up the project with your favourite generator
+$ cmake .. -G "Visual Studio 16 2019" # set up the project with your favourite generator
 $ msbuild # or make, or open the vcxproj, etc...
 ```
 
