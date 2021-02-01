@@ -46,5 +46,4 @@ The docker compose command to start the service is;
 
 `docker-compose up`
 
-
 The service will run at http://localhost:5001/
